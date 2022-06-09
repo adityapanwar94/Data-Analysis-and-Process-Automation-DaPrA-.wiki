@@ -1,5 +1,5 @@
 # Welcome to the Data-Analysis-and-Process-Automation (Introductory Wiki)
-## Understanding of the project:
+## My Understanding of the project:
 The eYRC - Eyantra robotics competition comes up with different themes for projects every year. The challenging task is to allot the themes for the registered teams. The aim of this project is to automate the allotment of themes/projects through machine learning models. The dataset available will consist of different parameters(skills required) for each project theme and the details of the skills, resources of each participant. The model should be able to map these and recommend appropriate theme to the team using any kind of methods like clustering, content-based filtering., etc.
 
 ## Literature survey - Course Recommendation Systems
