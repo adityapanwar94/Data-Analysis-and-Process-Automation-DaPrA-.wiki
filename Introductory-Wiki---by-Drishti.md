@@ -11,7 +11,7 @@ Eyantra Robotics Challenge has massive participation every year, with students r
 ***
 ## Literature Review:
 
-### An Automated Recommender System for Course Selection 
+### An Automated Recommender System for Course Selection (Research Paper)
 
 | Topic | Details |
 | ------------- | ------------- | 
@@ -20,7 +20,7 @@ Eyantra Robotics Challenge has massive participation every year, with students r
 | Relevance/Similarity to project |  We can utilise the results of previous themes. For example, for a theme involving ROS, we can develop association rules from the data of the top 10 teams that performed exceptionally in the theme. |
 | Notes | Might require performance data of previous themes |
 
-### A Course Recommender System based on Career Interests
+### A Course Recommender System based on Career Interests (Research Paper)
 
 | Topic | Details |
 | ------------- | ------------- | 
@@ -28,6 +28,16 @@ Eyantra Robotics Challenge has massive participation every year, with students r
 | Methodology | The course dataset had columns like course description and outcomes. The outcome column was preprocessed to determine the related skill. The job description dataset was implemented with the same data preprocessing techniques. K-means clustering grouped the job description data into relevant clusters. The user-entered query (list of skills) went through TF-IDF keyword extraction to store the top 10 keywords from the user query into a separate list. The list of skills acquired from both algorithms are combined and fed to the recommendation engine, which determines the cosine similarity score between the user skills and course skills.  |
 | Relevance/Similarity to project | We can implement the same technique by comparing the skills involved with the theme and the entire team. Also, by assigning weights to the level of skills the team has (novice, intermediate, professional) and to the themes, we can significantly improve the algorithm. |
 | Notes | None |
+
+### Build a Recommendation Engine With Collaborative Filtering (Web Article)
+[Build a Recommendation Engine With Collaborative Filtering](https://realpython.com/build-recommendation-engine-collaborative-filtering/#:~:text=Collaborative%20filtering%20is%20a%20technique,similar%20to%20a%20particular%20user.)
+
+| Topic | Details |
+| ------------- | ------------- | 
+| Summary | <p> Provides a basic understanding of collaborative filtering and its working principle with the help of an example. Explains the steps involved in building collaborative filtering and its types. </p> | 
+| Learnings | Collaborative filtering works on a dataset which consists of users and items. The user should rate the given items in the dataset. The rating is according to a set scale, for example, a range of 1 to 5 where 5 is the highest. The various types of collaborative filtering techniques define the approach adopted. The memory-based collaborative filter finds out the group of users similar to the target user with cosine similarity. Now, the ratings of the target user are predicted based on the average ratings of the top 5 to 10 users most similar to the target user. Similarly, the article went through user and item-based collaborative filtering. Further, it explained the dimensionality reduction technique for sparse data matrices. |
+| Relevance/Similarity to project | If we take the feedback data into account, we can implement this technique as the ratings over the theme will be provided by the previous participants. |
+| Notes | The feedback data might not be adequate. |
 
 
 
