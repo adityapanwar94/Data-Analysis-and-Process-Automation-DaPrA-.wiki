@@ -26,3 +26,13 @@ The eYRC - Eyantra robotics competition comes up with different themes for proje
 | **Proposed methodology**    | K-means clustering is used to cluster or group objects that are similar. N number of files of clusters are produced. Then Apriori rule algorithm is applied to find matching in all cluster files. The number of correct cluster are displayed as a result. Data preparation strategies involved here plays a key role to match the rules and clusters. |
 | **Inference**               | The methodology only with apriori association rule requires data preparation process. The combined approach using Simple K-means clustering and Apriori association rule algorithm does not require data preparation stage and the number of association rules are more. This combined approach increases the strength of the association rule.|
 
+## The need for recommender systems:
+* The success of e-learning platforms or a competition depends on the number of learners who can consistently work on it till the completion.
+* This requires optimized selection of students who can really perform well in that particular course work. 
+* There are lot of avenues available for students in today's e-learning platforms. So the task of selecting the course, which can really match the student's interest is difficult and tedious. 
+* To resolve all these issues recommender systems can be the best possible solution.
+* In e-learning platforms, recommender systems can be used to give personalized course recommendations to each user based on their individual interests, skills and requirements. Such an approach can help the learners to improve their learning performance and satisfaction as well.
+* In a competition such as eYRC, the process of allotment of themes plays a major role as it is the deciding factor of the performance of each team, hence there is need to allot best possible project for each team according their skills, interests and previous experience.
+* Being a participant, the person might not be aware of various parameters required and the effort it takes to complete the project during the selection process. The system can help the participants in this regard and give optimized suggestions. 
+
+
