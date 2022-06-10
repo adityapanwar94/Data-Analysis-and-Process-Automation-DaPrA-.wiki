@@ -7,8 +7,17 @@
 
 Eyantra Robotics Challenge has massive participation every year, with students registering by filling up their user profiles. These profiles gathered information about the users, ranging from their year and branch of engineering to the online courses and the skills they have acquired. This dataset is a source of assigning competition themes to the group of individuals participating as a team. **Thus, the project aims a devising a technique that can allocate a suitable theme for a particular group of participants based on their profile data. We have to develop a machine learning-based recommendation system that suggests themes for the new participants based on their profiles and previous year's data.**
 
+***
+## Why do we recommendation systems?
+
+[Link to the article for this section](https://iopscience.iop.org/article/10.1088/1757-899X/1098/3/032039/pdf)
+
+Since the global phenomena of the world wide web and connectivity of the internet have reached every household, the abundance of resources and content makes it almost impossible to filter out the most relevant part of the data. Everything from books, journals, articles, TV shows, subjects and courses was limited in the count due to a lack of information. Hence, owing to the information overload caused by the internet, we require modern tools for content personalisation in the big data realm. So, the need for a recommendation system is evident in our everyday life. Further, the number of courses in the framework of smart education today has dramatically increased. The course recommender systems are a versatile system for students with diverse interests and unique skills to opt for the perfect subject without manually analysing the vast profiles and resumes. 
+Finally, a theme recommender system curated for our problem statement will automate the theme and task allotment process. The advantage of such systems can be seen from the fact that these algorithms consider every parameter of the vast user's profile, ranging from age, gender, education, grades, skills, experience etc. The focus on every parameter might not be possible in the case of manual theme delegation.
+
 
 ***
+
 ## Literature Review:
 
 ### An Automated Recommender System for Course Selection (Research Paper)
