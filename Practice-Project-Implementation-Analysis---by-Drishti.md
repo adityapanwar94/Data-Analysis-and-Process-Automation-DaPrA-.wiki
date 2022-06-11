@@ -10,11 +10,13 @@
 3. The data cleaning process started with discarding invalid teams with less than four members or that didn't appear for the test.
 4. Further, separate columns for certificate level and frequency of participation was measured.
 5. Every data preprocessing step was implemented separately and combined together to form a data pipeline for datasets from other years.
+
 To be continued...
 
 ### Key Takeaways:
 1. The data cleaning and pre-processing steps were highly organised, as each function was implemented separately.
 2. We aim to follow the techniques defined here to develop a systematic pipeline for the cleaning and preprocessing of the dataset.
+
 To be continued...
 
 ***
