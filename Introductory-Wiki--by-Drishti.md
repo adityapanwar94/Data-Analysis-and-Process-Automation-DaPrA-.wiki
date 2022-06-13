@@ -13,6 +13,7 @@ e-Yantra Robotics Challenge has massive participation every year, with students 
 [Link to the article for this section](https://iopscience.iop.org/article/10.1088/1757-899X/1098/3/032039/pdf)
 
 Since the global phenomena of the world wide web and connectivity of the internet have reached every household, the abundance of resources and content makes it almost impossible to filter out the most relevant part of the data. Everything from books, journals, articles, TV shows, subjects and courses was limited in the count due to a lack of information. Hence, owing to the information overload caused by the internet, we require modern tools for content personalisation in the big data realm. So, the need for a recommendation system is evident in our everyday life. Further, the number of courses in the framework of smart education today has dramatically increased. 
+</br>
 The course recommender systems are a versatile system for students with diverse interests and unique skills to opt for the perfect subject without manually analysing the vast profiles and resumes. 
 Finally, a theme recommender system curated for our problem statement will automate the theme and task allotment process. The advantage of such systems can be seen from the fact that these algorithms consider every parameter of the vast user's profile, ranging from age, gender, education, grades, skills, experience etc. The focus on every parameter might not be possible in the case of manual theme delegation.
 
