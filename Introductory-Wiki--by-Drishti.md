@@ -5,7 +5,7 @@
 ***
 ## My understanding of the project:
 
-Eyantra Robotics Challenge has massive participation every year, with students registering by filling up their user profiles. These profiles gathered information about the users, ranging from their year and branch of engineering to the online courses and the skills they have acquired. This dataset is a source of assigning competition themes to the group of individuals participating as a team. **Thus, the project aims a devising a technique that can allocate a suitable theme for a particular group of participants based on their profile data. We have to develop a machine learning-based recommendation system that suggests themes for the new participants based on their profiles and previous year's data.**
+e-Yantra Robotics Challenge has massive participation every year, with students registering by filling up their user profiles. These profiles gathered information about the users, ranging from their year and branch of engineering to the online courses and the skills they have acquired. This dataset is a source of assigning competition themes to the group of individuals participating as a team. **Thus, the project aims a devising a technique that can allocate a suitable theme for a particular group of participants based on their profile data. We have to develop a machine learning-based recommendation system that suggests themes for the new participants based on their profiles and previous year's data.**
 
 ***
 ## Why do we need recommendation systems?
