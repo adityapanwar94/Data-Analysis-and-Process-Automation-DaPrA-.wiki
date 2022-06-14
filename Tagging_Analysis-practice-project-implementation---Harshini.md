@@ -1,5 +1,5 @@
 # Tagging Analysis Project
-## Learnings through the implementation
+## Learnings through the implementation of Data cleaning
 * The project's aim was to allot themes to the participating teams in the eYRC, with the datasets of 2016, 2017 and 2018 available. The dataset included different details like team details, test scores, previous experience and selection criteria.
 * So to implement this project the step done was data analysis and cleaning. The basic dataset consists of various attributes like Team id, eYRC Year, discipline id, eYRC theme, Score and so on.
 * To draw proper inferences from the available data, various data cleaning methods were applied,
@@ -21,3 +21,11 @@
 * Most of the data cleaning tasks can be applied similar other data sets also, and can be used in our project as well if required.
 * The data analysis for selecting the features also seems to be generic.
 * Some of the models like k-means clustering and decision trees can be used in the main project as well.
+## Learnings through implementation of data analysis 
+* The data analysis part was mainly carried out using some important python modules like matplotlib, pandas_profiling and seaborn.
+* The pandeas_profiling proved to be very helpful because it gave a detailed report of the attributed or features present in the dataset and also helps to check the correctness of the data cleaning task performed so far.
+* The following charts were implemented for analyzing and visualizing data
+1. Pie Chart giving a Distribution of Participants from Each Branch
+1. Pie Chart giving a Distribution of Participants from Each Discipline
+1. Pie Chart to Show Distribution of Which Year Students Took More Part
+1. Bar chart to show Frequency of Participations in e-Yantra Before 2016
