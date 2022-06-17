@@ -74,7 +74,8 @@ Datasets and preliminary codebase were obtained from:
 1. https://www.kaggle.com/code/kushal1996/customer-segmentation-k-means-analysis/data
 2. https://www.kaggle.com/code/kushal1996/customer-segmentation-k-means-analysis/data
 
-
+Some Resources for future reference:
+1. https://github.com/daicoolb/RecommenderSystem-Paper
 
 
 
