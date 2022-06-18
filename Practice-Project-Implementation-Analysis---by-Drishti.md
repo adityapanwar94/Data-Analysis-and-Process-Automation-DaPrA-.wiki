@@ -76,6 +76,8 @@ Datasets and preliminary codebase were obtained from:
 
 Some Resources for future reference:
 1. https://github.com/daicoolb/RecommenderSystem-Paper
+2. https://towardsdatascience.com/for-your-next-project-i-recommend-ab89cad53dec
+3. https://towardsdatascience.com/feature-selection-techniques-in-machine-learning-with-python-f24e7da3f36e
 
 
 
